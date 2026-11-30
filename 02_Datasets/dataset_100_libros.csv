@@ -1,0 +1,101 @@
+﻿isbn,titulo,autor,genero_principal,publico_objetivo,saga_o_independiente,numero_paginas,anio_publicacion,calificacion_promedio,cantidad_evaluaciones,premios_ganados,precio_mxn
+1,Cien años de soledad,Gabriel García Márquez,Realismo Mágico,Adultos,Independiente,417,1967,4.4,11812,4,379
+2,Rayuela,Julio Cortázar,Ficción Contemporánea,Adultos,Independiente,600,1963,4.3,52524,5,499
+3,Pedro Páramo,Juan Rulfo,Realismo Mágico,Adultos,Independiente,120,1955,4.5,59037,5,169
+4,La casa de los espíritus,Isabel Allende,Realismo Mágico,Adultos,Independiente,433,1982,4.8,29631,1,389
+5,Ficciones,Jorge Luis Borges,Cuento,Adultos,Independiente,174,1944,4.2,77502,0,279
+6,El Aleph,Jorge Luis Borges,Cuento,Adultos,Independiente,146,1949,4.2,180968,1,149
+7,La ciudad y los perros,Mario Vargas Llosa,Ficción Contemporánea,Adultos,Independiente,448,1963,4.8,1671578,2,329
+8,Aura,Carlos Fuentes,Fantasía,Adultos,Independiente,64,1962,4.5,128266,1,149
+9,El laberinto de la soledad,Octavio Paz,Ensayo,Adultos,Independiente,343,1950,4.2,145266,0,309
+10,Los detectives salvajes,Roberto Bolaño,Ficción Contemporánea,Adultos,Independiente,609,1998,4.5,88285,2,479
+11,1984,George Orwell,Ciencia Ficción,Adultos,Independiente,328,1949,4.2,5551,2,369
+12,Un mundo feliz,Aldous Huxley,Ciencia Ficción,Adultos,Independiente,288,1932,4.2,94866,1,299
+13,Fahrenheit 451,Ray Bradbury,Ciencia Ficción,Adultos,Independiente,249,1953,4.4,108049,0,339
+14,El guardián entre el centeno,J.D. Salinger,Ficción Contemporánea,Adultos,Independiente,277,1951,3.7,3972329,3,229
+15,Matar a un ruiseñor,Harper Lee,Drama,Adultos,Independiente,324,1960,3.8,73973,3,239
+16,Orgullo y prejuicio,Jane Austen,Romance Clásico,Adultos,Independiente,279,1813,4.1,155176,1,289
+17,Jane Eyre,Charlotte Brontë,Romance Clásico,Adultos,Independiente,500,1847,4,93707,0,419
+18,Cumbres borrascosas,Emily Brontë,Romance Clásico,Adultos,Independiente,416,1847,4.4,17102,0,359
+19,Moby Dick,Herman Melville,Aventura,Adultos,Independiente,720,1851,4,548111,4,429
+20,Frankenstein,Mary Shelley,Terror,Adultos,Independiente,280,1818,3.9,304948,1,289
+21,Drácula,Bram Stoker,Terror,Adultos,Independiente,418,1897,4.7,323368,3,309
+22,El retrato de Dorian Gray,Oscar Wilde,Ficción Filosófica,Adultos,Independiente,254,1890,4.2,25233,4,299
+23,Mujercitas,Louisa May Alcott,Clásico Juvenil,Para todos,Independiente,528,1868,4.3,809515,1,429
+24,Alicia en el país de las maravillas,Lewis Carroll,Fantasía,Infantil,Independiente,200,1865,3.9,12054,1,209
+25,Peter Pan,J.M. Barrie,Fantasía,Infantil,Independiente,207,1911,4.1,238061,0,229
+26,El mago de Oz,L. Frank Baum,Fantasía,Infantil,Saga,154,1900,4.3,2638400,0,179
+27,Las aventuras de Tom Sawyer,Mark Twain,Aventura,Para todos,Saga,274,1876,4,22341,0,279
+28,Las aventuras de Huckleberry Finn,Mark Twain,Aventura,Adultos,Saga,366,1884,4.4,42215,3,369
+29,La isla del tesoro,Robert Louis Stevenson,Aventura,Para todos,Independiente,304,1883,4.1,114631,2,259
+30,Don Quijote de la Mancha,Miguel de Cervantes,Clásico,Adultos,Independiente,863,1605,4.2,46387,2,599
+31,Harry Potter y la piedra filosofal,J.K. Rowling,Fantasía,Juvenil,Saga,223,1997,4.1,9643,1,239
+32,Harry Potter y la cámara secreta,J.K. Rowling,Fantasía,Juvenil,Saga,251,1998,4.9,109408,2,239
+33,Harry Potter y el prisionero de Azkaban,J.K. Rowling,Fantasía,Juvenil,Saga,317,1999,4.3,20061,2,299
+34,Harry Potter y el cáliz de fuego,J.K. Rowling,Fantasía,Juvenil,Saga,636,2000,4,200865,0,429
+35,Harry Potter y la Orden del Fénix,J.K. Rowling,Fantasía,Juvenil,Saga,766,2003,4.5,24856,1,509
+36,Harry Potter y el misterio del príncipe,J.K. Rowling,Fantasía,Juvenil,Saga,607,2005,3.9,1009435,3,409
+37,Harry Potter y las reliquias de la Muerte,J.K. Rowling,Fantasía,Juvenil,Saga,607,2007,4.4,30488,4,529
+38,El Hobbit,J.R.R. Tolkien,Fantasía,Juvenil,Independiente,310,1937,3.7,60895,3,309
+39,La Comunidad del Anillo,J.R.R. Tolkien,Fantasía,Adultos,Saga,423,1954,3.9,334461,0,329
+40,Las dos torres,J.R.R. Tolkien,Fantasía,Adultos,Saga,352,1954,4.4,15579,0,329
+41,El retorno del Rey,J.R.R. Tolkien,Fantasía,Adultos,Saga,416,1955,4.5,138855,0,349
+42,Juego de tronos,George R.R. Martin,Fantasía Épica,Adultos,Saga,694,1996,4.4,701316,1,489
+43,Choque de reyes,George R.R. Martin,Fantasía Épica,Adultos,Saga,768,1998,4.3,8855,2,559
+44,Tormenta de espadas,George R.R. Martin,Fantasía Épica,Adultos,Saga,973,2000,4.2,130216,2,669
+45,Festín de cuervos,George R.R. Martin,Fantasía Épica,Adultos,Saga,753,2005,3.9,145775,5,509
+46,Danza de dragones,George R.R. Martin,Fantasía Épica,Adultos,Saga,1056,2011,4.1,318932,1,649
+47,Los juegos del hambre,Suzanne Collins,Distopía,Juvenil,Saga,374,2008,4.2,15437,3,329
+48,En llamas,Suzanne Collins,Distopía,Juvenil,Saga,391,2009,4.6,13620,4,249
+49,Sinsajo,Suzanne Collins,Distopía,Juvenil,Saga,390,2010,4.4,215973,2,279
+50,Crepúsculo,Stephenie Meyer,Romance Paranormal,Juvenil,Saga,498,2005,3.8,154118,3,449
+51,Luna nueva,Stephenie Meyer,Romance Paranormal,Juvenil,Saga,563,2006,4.4,143736,2,499
+52,Eclipse,Stephenie Meyer,Romance Paranormal,Juvenil,Saga,629,2007,4.2,165988,1,449
+53,Amanecer,Stephenie Meyer,Romance Paranormal,Juvenil,Saga,756,2008,4.1,35595,4,549
+54,El ladrón del rayo,Rick Riordan,Fantasía Mitológica,Juvenil,Saga,377,2005,4.5,139857,1,349
+55,El mar de los monstruos,Rick Riordan,Fantasía Mitológica,Juvenil,Saga,279,2006,4.6,153216,3,409
+56,La maldición del titán,Rick Riordan,Fantasía Mitológica,Juvenil,Saga,312,2007,4.6,33808,1,349
+57,La batalla del laberinto,Rick Riordan,Fantasía Mitológica,Juvenil,Saga,361,2008,4,1621175,1,329
+58,El último héroe del Olimpo,Rick Riordan,Fantasía Mitológica,Juvenil,Saga,381,2009,4.2,200937,3,299
+59,Dune,Frank Herbert,Ciencia Ficción,Adultos,Saga,412,1965,4.4,16531,0,289
+60,El mesías de Dune,Frank Herbert,Ciencia Ficción,Adultos,Saga,256,1969,4.6,264297,1,289
+61,Hijos de Dune,Frank Herbert,Ciencia Ficción,Adultos,Saga,444,1976,4.2,22879,1,339
+62,Fundación,Isaac Asimov,Ciencia Ficción,Adultos,Saga,255,1951,4.2,321459,0,219
+63,Fundación e Imperio,Isaac Asimov,Ciencia Ficción,Adultos,Saga,247,1952,4,561234,1,249
+64,Segunda Fundación,Isaac Asimov,Ciencia Ficción,Adultos,Saga,210,1953,3.9,28824,2,209
+65,"El león, la bruja y el ropero",C.S. Lewis,Fantasía,Infantil,Saga,206,1950,4.5,418764,0,319
+66,El príncipe Caspian,C.S. Lewis,Fantasía,Infantil,Saga,223,1951,4.7,183353,3,299
+67,La travesía del Viajero del Alba,C.S. Lewis,Fantasía,Infantil,Saga,216,1952,4.3,338774,4,259
+68,La silla de plata,C.S. Lewis,Fantasía,Infantil,Saga,243,1953,4.6,1698386,4,329
+69,El caballo y su niño,C.S. Lewis,Fantasía,Infantil,Saga,224,1954,4.4,68317,1,269
+70,El sobrino del mago,C.S. Lewis,Fantasía,Infantil,Saga,202,1955,4.1,31869,1,219
+71,La última batalla,C.S. Lewis,Fantasía,Infantil,Saga,211,1956,4.4,25996,0,319
+72,El resplandor,Stephen King,Terror,Adultos,Independiente,447,1977,4.8,29035,0,399
+73,It (Eso),Stephen King,Terror,Adultos,Independiente,1138,1986,4.3,87934,4,679
+74,Misery,Stephen King,Terror,Adultos,Independiente,310,1987,4.8,164674,2,299
+75,Carrie,Stephen King,Terror,Adultos,Independiente,199,1974,3.5,149497,1,209
+76,Cementerio de animales,Stephen King,Terror,Adultos,Independiente,373,1983,4.5,341387,1,279
+77,El código Da Vinci,Dan Brown,Thriller,Adultos,Saga,489,2003,4.3,100659,3,429
+78,Ángeles y demonios,Dan Brown,Thriller,Adultos,Saga,616,2000,4.2,873532,4,529
+79,Perdida,Gillian Flynn,Thriller Psicológico,Adultos,Independiente,415,2012,4.3,66370,4,299
+80,Los hombres que no amaban a las mujeres,Stieg Larsson,Thriller,Adultos,Saga,590,2005,3.7,5000000,3,469
+81,La paciente silenciosa,Alex Michaelides,Thriller Psicológico,Adultos,Independiente,336,2019,4.2,252332,2,289
+82,El marciano,Andy Weir,Ciencia Ficción,Adultos,Independiente,369,2011,4.4,27289,2,319
+83,Proyecto Hail Mary,Andy Weir,Ciencia Ficción,Adultos,Independiente,476,2021,4.7,19804,0,359
+84,El alquimista,Paulo Coelho,Ficción de aventuras,Para todos,Independiente,163,1988,4.1,203558,4,199
+85,La ladrona de libros,Markus Zusak,Ficción Histórica,Juvenil,Independiente,552,2005,4.1,70601,2,429
+86,Cometas en el cielo,Khaled Hosseini,Drama,Adultos,Independiente,371,2003,4.1,288082,5,299
+87,Neuromante,William Gibson,Cyberpunk,Adultos,Saga,271,1984,4.6,200758,2,299
+88,Snow Crash,Neal Stephenson,Cyberpunk,Adultos,Independiente,470,1992,4.4,88499,0,379
+89,La mano izquierda de la oscuridad,Ursula K. Le Guin,Ciencia Ficción,Adultos,Independiente,286,1969,4.1,27717,3,279
+90,American Gods,Neil Gaiman,Fantasía,Adultos,Independiente,465,2001,4.5,10175,5,349
+91,Buenos presagios,Terry Pratchett & Neil Gaiman,Fantasía Cómica,Adultos,Independiente,412,1990,4.3,50525,1,329
+92,El nombre del viento,Patrick Rothfuss,Fantasía Épica,Adultos,Saga,662,2007,4.6,356681,0,509
+93,El imperio final (Mistborn),Brandon Sanderson,Fantasía Épica,Adultos,Saga,541,2006,4.1,136099,8,439
+94,El camino de los reyes,Brandon Sanderson,Fantasía Épica,Adultos,Saga,1007,2010,4.2,15235,1,609
+95,El diario de Noah,Nicholas Sparks,Romance,Adultos,Independiente,214,1996,4.2,127998,2,259
+96,Yo antes de ti,Jojo Moyes,Romance,Adultos,Saga,369,2012,3.9,175953,3,359
+97,Bajo la misma estrella,John Green,Romance,Juvenil,Independiente,313,2012,4.4,26218,4,239
+98,Outlander,Diana Gabaldon,Romance Histórico,Adultos,Saga,850,1991,4.4,124316,3,599
+99,El conde de Montecristo,Alexandre Dumas,Aventura,Adultos,Independiente,1276,1844,4.3,107722,0,759
+100,Los miserables,Victor Hugo,Ficción Histórica,Adultos,Independiente,1463,1862,4.2,17774,0,899
